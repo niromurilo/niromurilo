@@ -55,7 +55,7 @@ python main.py web --demo
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-Em desenvolvimento: Machine Learning · RAG
+Em estudo: Docker · Machine Learning · RAG
 
 ---
 
@@ -64,8 +64,7 @@ Em desenvolvimento: Machine Learning · RAG
 | Repositório | Descrição | Stack |
 |---|---|---|
 | [api-contatos-fastapi](https://github.com/niromurilo/api-contatos-fastapi) | API REST com validação e testes | FastAPI, Python |
-| [estudos-python](https://github.com/niromurilo/estudos-python) | Análise de dados reais — 142k linhas | Python, Pandas |
-| [crud-python-sql](https://github.com/niromurilo/crud-python-sql) | CRUD completo com Python e SQL | Python, SQL |
+| [estudos-python](https://github.com/niromurilo/estudos-python) | Notebooks de Python e análise de dados | Python, Pandas |
 
 ---
 
@@ -76,5 +75,5 @@ Em desenvolvimento: Machine Learning · RAG
 - [x] SQL — Integração com Python
 - [x] IA aplicada — Groq, Ollama e revisão de questões geradas
 - [ ] FastAPI avançado
-- [x] Docker — aplicação containerizada com Compose
+- [ ] Docker — Dockerfile, imagens, volumes e Compose (em estudo)
 - [ ] Machine Learning
