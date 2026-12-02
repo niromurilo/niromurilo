@@ -63,17 +63,13 @@ Em estudo: Docker · Machine Learning · RAG
 
 | Repositório | Descrição | Stack |
 |---|---|---|
-| [api-contatos-fastapi](https://github.com/niromurilo/api-contatos-fastapi) | API REST com validação e testes | FastAPI, Python |
+| [api-contatos-fastapi](https://github.com/niromurilo/api-contatos-fastapi) | API REST com CRUD e validação de dados | FastAPI, Python |
 | [estudos-python](https://github.com/niromurilo/estudos-python) | Notebooks de Python e análise de dados | Python, Pandas |
 
 ---
 
-## Progresso
+## Foco atual
 
-- [x] Python — Fundamentos e Básico (Intermediário em andamento)
-- [x] Pandas — Análise de dados
-- [x] SQL — Integração com Python
-- [x] IA aplicada — Groq, Ollama e revisão de questões geradas
-- [ ] FastAPI avançado
-- [ ] Docker — Dockerfile, imagens, volumes e Compose (em estudo)
-- [ ] Machine Learning
+- **Base consolidada:** Python, Pandas, SQL e IA aplicada (Groq/Ollama).
+- **Aprofundando:** FastAPI, Docker (Dockerfile, volumes e Compose), Machine Learning e RAG.
+- **Próximo marco:** contribuir com um projeto open source e publicar um estudo de caso do enem-agent.
