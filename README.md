@@ -15,7 +15,7 @@ Construindo experiência prática rumo a Engenharia de IA (LLMs, RAG e agentes).
 
 [![Interface do enem-agent](https://raw.githubusercontent.com/niromurilo/enem-agent/main/docs/assets/social-preview.png)](https://github.com/niromurilo/enem-agent)
 
-Simulados do ENEM com **1.251 questões oficiais**, correção imediata e relatório por área, nível, habilidade e tipo de erro. Interface web local em Flask, simulado no terminal, geração de questões com **Groq** e fallback **Ollama**, 97 testes e CI em Python 3.11, 3.12 e 3.13.
+Simulados do ENEM com **1.251 questões oficiais**, correção imediata e relatório por área, nível, habilidade e tipo de erro. Interface web local em Flask, simulado no terminal, geração de questões com **Groq** e fallback **Ollama**, 130 testes, 76% de cobertura, Docker e CI em Python 3.11, 3.12 e 3.13.
 
 **Demo sem baixar o banco oficial:**
 
@@ -55,7 +55,7 @@ python main.py web --demo
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-Em desenvolvimento: Docker · Machine Learning · RAG
+Em desenvolvimento: Machine Learning · RAG
 
 ---
 
@@ -76,5 +76,5 @@ Em desenvolvimento: Docker · Machine Learning · RAG
 - [x] SQL — Integração com Python
 - [x] IA aplicada — Groq, Ollama e revisão de questões geradas
 - [ ] FastAPI avançado
-- [ ] Docker e deploy
+- [x] Docker — aplicação containerizada com Compose
 - [ ] Machine Learning
